@@ -5,4 +5,4 @@ Contents:
 - Journals/ - All course journals
 - Project/ - Code, comments explaining validation, and written documentation
 
-Instructor: Zach Probst, M.S. - GitHub username pending, collaborator to be added when known
+Instructor: Zach Probst, M.S. 
