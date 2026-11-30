@@ -1,0 +1,242 @@
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: abc
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 9 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1.2
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 9 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 2147483648
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 1 minute 10 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1
+Enter name: car
+Enter price: abc
+
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 7 minutes 50 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1
+Enter name: NaN
+Enter price: NaN
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 41 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1
+Enter name: Car
+Enter price: NaN
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 12 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1
+Enter name: Car
+Enter price: Infinity
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 12 seconds)
+
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1
+Enter name: car
+Enter price: -50
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 14 seconds)
+
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1
+Enter name: Car
+Enter price: 100
+In stock? (Enter true or false): yes
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 17 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): car
+Enter id: 1
+Enter name: 100
+Enter price: 100
+In stock? (Enter true or false): true
+All Wheel Drive? (Enter true or false): yes
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 25 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): boat
+Enter id: 1
+Enter name: Boat
+Enter price: 100
+In stock? (Enter true or false): true
+Enter hull size: -1
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 17 seconds)
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 2
+Add Vehicle Menu:
+Enter vehicle type (boat, car, or plane): plane
+Enter id: 1
+Enter name: plane
+Enter price: 100
+In stock? (Enter true or false): true
+Twin Engine? (Enter true or false): yes
+Vehicle Creation failed! System shutting down!
+BUILD SUCCESSFUL (total time: 22 seconds)
+
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 3
+View Vehicle Menu:
+Enter Vehicle ID: abc
+Vehicle Search failed! System shutting down!
+BUILD SUCCESSFUL (total time: 5 seconds)
+
+
+run:
+
+Main Menu
+1: Display All Vehicles.
+2: Add Vehicle.
+3: View Vehicle.
+4: Remove Vehicle.
+5: Exit.
+Enter a choice: 4
+Remove Vehicle Menu:
+Enter Vehicle ID: abc
+Vehicle Deletion failed! System shutting down!
+BUILD SUCCESSFUL (total time: 3 seconds)
+
+
+
+
+
