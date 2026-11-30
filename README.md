@@ -1,5 +1,5 @@
 # CS503 Portfolio
-Shane Hanson - CS 503 Object-Oriented Programming, SNHU
+Eric Hanson - CS 503 Object-Oriented Programming, SNHU
 
 Contents:
 - Journals/ - All course journals
